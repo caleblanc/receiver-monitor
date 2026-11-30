@@ -62,10 +62,7 @@
  },
  "sources": {
   "bestbuy": {
-   "failures": 1,
-   "last_error": "Network error for https://www.bestbuy.ca/ecomm-api/availability/products?accept=application%2Fvnd.bestbuy.standardproduct.v1%2Bjson&accept-language=en-CA&postalCode=T9H&skus=18164708%7C16481385%7C15088082%7C15088081%7C12869608%7C12472183%7C13199407%7C15312101%7C13801818%7C16470000%7C14635574%7C20154",
-   "last_error_at": "2026-11-30T01:27:07+00:00",
-   "skip_until": null
+   "failures": 0
   },
   "mtc": {
    "failures": 0
