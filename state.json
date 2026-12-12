@@ -62,10 +62,7 @@
  },
  "sources": {
   "bestbuy": {
-   "failures": 1,
-   "last_error": "HTTP 403 from https://www.bestbuy.ca/api/v2/json/search?currentRegion=AB&lang=en-CA&page=1&pageSize=100&sortBy=relevance&sortDir=desc&query=&categoryid=20313",
-   "last_error_at": "2026-12-12T06:47:07+00:00",
-   "skip_until": null
+   "failures": 0
   },
   "mtc": {
    "failures": 0
