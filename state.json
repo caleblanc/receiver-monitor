@@ -50,10 +50,11 @@
   },
   "bestbuy:17931030": {
    "alerted_at": "2026-12-17T17:27:08+00:00",
-   "available": true,
+   "available": false,
    "model": "STR-DH590",
    "price": 84.95,
-   "title": "Refurbished(Fair) - Sony STR-DH590 5.2 Channel 4K Ultra HD Home Theatre AV Receiver"
+   "title": "Refurbished(Fair) - Sony STR-DH590 5.2 Channel 4K Ultra HD Home Theatre AV Receiver",
+   "unavailable_since": "2026-12-17T21:47:14+00:00"
   }
  },
  "meta": {
@@ -64,11 +65,7 @@
    "failures": 0
   },
   "mtc": {
-   "broken_alerted": true,
-   "failures": 3,
-   "last_error": "HTTP 403 from https://mtcfactoryoutlet.com/wp-json/wc/store/v1/products?per_page=100&page=1",
-   "last_error_at": "2026-12-17T20:27:25+00:00",
-   "skip_until": "2026-12-17T21:27:25+00:00"
+   "failures": 0
   },
   "skadi": {
    "failures": 0
