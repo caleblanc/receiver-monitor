@@ -2,10 +2,11 @@
  "listings": {
   "bestbuy:12869608": {
    "alerted_at": "2026-12-18T23:07:12+00:00",
-   "available": true,
+   "available": false,
    "model": "STR-DH590",
    "price": 299.99,
-   "title": "Open Box - Sony STR-DH590 5.2 Channel 4K Ultra HD AV Receiver"
+   "title": "Open Box - Sony STR-DH590 5.2 Channel 4K Ultra HD AV Receiver",
+   "unavailable_since": "2026-12-19T15:07:31+00:00"
   },
   "bestbuy:14542511": {
    "alerted_at": "2026-11-26T17:27:08+00:00",
@@ -64,11 +65,7 @@
    "failures": 0
   },
   "mtc": {
-   "broken_alerted": true,
-   "failures": 3,
-   "last_error": "HTTP 403 from https://mtcfactoryoutlet.com/wp-json/wc/store/v1/products?per_page=100&page=1",
-   "last_error_at": "2026-12-19T13:47:29+00:00",
-   "skip_until": "2026-12-19T14:47:29+00:00"
+   "failures": 0
   },
   "skadi": {
    "failures": 0
