@@ -62,16 +62,10 @@
  },
  "sources": {
   "bestbuy": {
-   "failures": 1,
-   "last_error": "HTTP 403 from https://www.bestbuy.ca/api/v2/json/search?currentRegion=AB&lang=en-CA&page=1&pageSize=100&sortBy=relevance&sortDir=desc&query=&categoryid=20313",
-   "last_error_at": "2026-12-20T23:47:10+00:00",
-   "skip_until": null
+   "failures": 0
   },
   "mtc": {
-   "failures": 2,
-   "last_error": "HTTP 403 from https://mtcfactoryoutlet.com/wp-json/wc/store/v1/products?per_page=100&page=1",
-   "last_error_at": "2026-12-20T23:27:27+00:00",
-   "skip_until": "2026-12-20T23:47:27+00:00"
+   "failures": 0
   },
   "skadi": {
    "failures": 0
