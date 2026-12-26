@@ -66,10 +66,10 @@
   },
   "mtc": {
    "broken_alerted": true,
-   "failures": 4,
+   "failures": 5,
    "last_error": "MTC returned zero products (blocked or API changed?)",
-   "last_error_at": "2026-12-26T16:47:12+00:00",
-   "skip_until": "2026-12-26T19:07:12+00:00"
+   "last_error_at": "2026-12-26T19:27:10+00:00",
+   "skip_until": "2026-12-26T21:47:10+00:00"
   },
   "skadi": {
    "failures": 0
