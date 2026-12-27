@@ -66,10 +66,10 @@
   },
   "mtc": {
    "broken_alerted": true,
-   "failures": 15,
+   "failures": 16,
    "last_error": "HTTP 403 from https://mtcfactoryoutlet.com/wp-json/wc/store/v1/products?per_page=100&page=1",
-   "last_error_at": "2026-12-27T20:27:25+00:00",
-   "skip_until": "2026-12-27T22:47:25+00:00"
+   "last_error_at": "2026-12-27T22:47:27+00:00",
+   "skip_until": "2026-12-28T01:07:27+00:00"
   },
   "skadi": {
    "failures": 0
